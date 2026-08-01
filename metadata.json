@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "A complete Life Operating System that creates a personalized daily routine for every profession and helps users execute it consistently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
